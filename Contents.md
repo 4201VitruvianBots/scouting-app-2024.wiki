@@ -15,6 +15,7 @@
             - TypeScript
             - Vite
             - React
+            - React Router
             - Tailwind CSS
             - Express
             - MongoDB
@@ -25,7 +26,6 @@
         - Important reusable code
             - `useQueue`
             - `TeamDropdown`
-            - 
         - Main parts
             - Apps
             - `Workspace`
@@ -33,5 +33,6 @@
     - Database Models
 - Usage
     - Setup Instructions
+        - Server scripts
     - Admining
-    - Analysis
+    - Data Analysis
