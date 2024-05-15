@@ -1,5 +1,3 @@
-# Team 4201 Data Science 2024 Documentation
-
 - Apps Overview
     - Match App
     - Super Scout App
