@@ -1,12 +1,12 @@
 - Apps Overview
-    - [Match App](Match%20App)
-    - Super Scout App
+    - [Match App](Match-App)
+    - [Super Scout App](Super-Scout-App)
     - Recon App
-    - Pit App
+    - [Pit App](Pit-App)
     - Admin App
     - Picklist App
-    - Score Calculator
-    - Games
+    - [Score Calculator](Score-Calculator)
+    - [Games](Games)
 - Code
     - Repository Infrastructure
         - Layout & Monorepo
